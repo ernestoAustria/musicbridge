@@ -14,7 +14,7 @@ async function analyze(){
  out.replaceChildren();
  if(!token){say('Bitte zuerst Spotify verbinden.');return}
  const granted=(token.scope||'').split(' ');
- if(scope.some(s=>!granted.includes(s))){say('Für das Musikprofil sind zusätzliche Spotify-Leserechte erforderlich. Bitte „Spotify-Zugriff erweitern“ wählen.');return}
+ if(scope.some(s=>!granted.includes(s))){say('Fehlende Musikprofil-Rechte: '+scope.filter(s=>!granted.includes(s)).join(', ')+'. Bitte „Spotify-Zugriff fürs Musikprofil“ wählen. Falls Spotify diese Rechte nicht freigibt, ist das durch die Spotify-App-Berechtigungen begrenzt.');return}
  el('profileAnalyze').disabled=true;
  try{
   const tasks=[
@@ -51,5 +51,5 @@ async function analyze(){
  }catch(e){say('Analyse fehlgeschlagen: '+e.message)}finally{el('profileAnalyze').disabled=false}
 }
 el('profileAnalyze').onclick=analyze;
-el('profileAuthorize').onclick=()=>login();
+el('profileAuthorize').onclick=()=>login('profile');
 })();
