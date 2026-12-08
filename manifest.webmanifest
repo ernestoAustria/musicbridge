@@ -1,0 +1,9 @@
+{
+  "name": "MusicBridge",
+  "short_name": "MusicBridge",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#101727",
+  "description": "Privater Playlist-Manager"
+}
