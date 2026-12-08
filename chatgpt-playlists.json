@@ -1,4 +1,42 @@
 {
   "version": 1,
-  "playlists": []
+  "playlists": [
+    {
+      "id": "stax-soul-classics-2026-12-08",
+      "name": "Stax Soul Classics – 7 Essentials",
+      "hint": "Sieben legendäre Stax-Soul-Hits: Otis Redding, Sam & Dave, Booker T. & the M.G.'s und mehr",
+      "description": "Sieben Klassiker aus dem Memphis-Soul-Umfeld von Stax Records.",
+      "createdAt": "2026-12-08T23:00:00+01:00",
+      "tracks": [
+        {
+          "title": "(Sittin' On) The Dock of the Bay",
+          "artist": "Otis Redding"
+        },
+        {
+          "title": "Soul Man",
+          "artist": "Sam & Dave"
+        },
+        {
+          "title": "Green Onions",
+          "artist": "Booker T. & the M.G.'s"
+        },
+        {
+          "title": "Knock on Wood",
+          "artist": "Eddie Floyd"
+        },
+        {
+          "title": "Hold On, I'm Comin'",
+          "artist": "Sam & Dave"
+        },
+        {
+          "title": "B-A-B-Y",
+          "artist": "Carla Thomas"
+        },
+        {
+          "title": "Try a Little Tenderness",
+          "artist": "Otis Redding"
+        }
+      ]
+    }
+  ]
 }
